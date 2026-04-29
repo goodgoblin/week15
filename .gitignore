@@ -1,0 +1,7 @@
+*.class
+*.jar
+*.properties
+*.bin
+*.lock
+.gradle/
+gradlew
